@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "冲压件招投标商机查询"
+display_name_en: "Stamped Parts Opportunity Search"
+short_description: "发现冲压件线索并按原文核验"
+description: "查询冲压件招采公告，区分冲压件采购、冲压加工和设备采购；默认全国近30天第1页、每页10条，分析默认近6个月且最多5页样本。"
+default_prompt: "使用 $stamped-parts-procurement-radar 查找冲压件招采线索，按公告核验业务和采购范围。"
+examples_zh:
+  - "查全国近30天冲压件采购公告，先看第1页。"
+  - "查江苏冲压件项目，区分冲压件采购、冲压加工和设备采购。"
+  - "分析近6个月冲压件采购公告的地区分布，说明样本范围和限制。"
+examples_en:
+  - "Find nationwide stamped parts procurement notices from the past 30 days, starting with page one."
+  - "Find stamped parts projects in Jiangsu, distinguishing stamped parts purchases, stamping services and equipment purchases."
+  - "Analyze the regional distribution of stamped parts procurement notices over six months, stating sample limits."
+interface:
+  display_name: "冲压件招投标商机查询"
+  short_description: "发现冲压件线索并按原文核验"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $stamped-parts-procurement-radar 查找冲压件招采线索。"
